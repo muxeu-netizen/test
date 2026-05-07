@@ -1,0 +1,15 @@
+document.getElementById('feedback-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    // Получаем данные
+    const name = this.name.value;
+    const phone = this.phone.value;
+    
+    // Здесь обычно идет отправка на почту или в Telegram через API
+    // Для примера просто выведем сообщение
+    const status = document.getElementById('form-status');
+    status.innerHTML = `<p style="color: green; text-align: center; margin-top: 20px;">
+        Спасибо, ${name}! Мы перезвоним вам на номер ${phone} в течение 15 минут.</p>`;
+    
+    this.reset(); // Очистить форму
+});

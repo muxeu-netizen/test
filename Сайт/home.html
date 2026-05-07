@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чистый Дом — Профессиональный клининг</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <div class="logo">Чистый<span>Дом</span></div>
+        <ul>
+            <li><a href="#prices">Цены</a></li>
+            <li><a href="#gallery">Наши работы</a></li>
+            <li><a href="#contact">Заказать</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Профессиональная уборка квартир в вашем городе</h1>
+        <p>Вернем чистоту и уют за 4 часа. Используем только ЭКО-средства.</p>
+        <a href="#contact" class="btn">Рассчитать стоимость</a>
+    </div>
+</section>
+
+<section id="prices" class="container">
+    <h2 class="section-title">Наши услуги и цены</h2>
+    <div class="price-grid">
+        <div class="price-card">
+            <h3>Поддерживающая</h3>
+            <div class="price">от 2 500 ₽</div>
+            <ul>
+                <li>Влажная уборка полов</li>
+                <li>Протирка пыли (до 1.5м)</li>
+                <li>Мытье сантехники</li>
+            </ul>
+            <p class="footnote">* Цена зависит от площади квартиры</p>
+        </div>
+        <div class="price-card featured">
+            <h3>Генеральная</h3>
+            <div class="price">от 5 900 ₽</div>
+            <ul>
+                <li>Удаление сложных загрязнений</li>
+                <li>Мойка окон (опция)</li>
+                <li>Обезжиривание кухни</li>
+            </ul>
+            <p class="footnote">* Время работы: от 6 до 10 часов</p>
+        </div>
+        <div class="price-card">
+            <h3>После ремонта</h3>
+            <div class="price">от 8 000 ₽</div>
+            <ul>
+                <li>Сбор мелкого мусора</li>
+                <li>Удаление строительной пыли</li>
+                <li>Очистка следов краски/затирки</li>
+            </ul>
+            <p class="footnote">* Рассчитывается индивидуально</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery" class="container">
+    <h2 class="section-title">Результаты нашей работы</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="https://via.placeholder.com/400x300?text=Kitchen+Before" alt="Кухня до">
+            <p>Кухня: удаление жира</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://via.placeholder.com/400x300?text=Bathroom+After" alt="Ванная после">
+            <p>Ванная: удаление налета</p>
+        </div>
+        <div class="gallery-item">
+            <img src="https://via.placeholder.com/400x300?text=Room+Clean" alt="Гостиная">
+            <p>Гостиная после генуборки</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+    <div class="container">
+        <h2 class="section-title">Оставить заявку</h2>
+        <form id="feedback-form">
+            <input type="text" name="name" placeholder="Ваше имя" required>
+            <input type="tel" name="phone" placeholder="Номер телефона" required>
+            <select name="service">
+                <option value="regular">Поддерживающая уборка</option>
+                <option value="deep">Генеральная уборка</option>
+                <option value="post-construction">После ремонта</option>
+            </select>
+            <button type="submit" class="btn">Перезвоните мне</button>
+        </form>
+        <div id="form-status"></div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2023 ЧистыйДом. Все права защищены. Работаем 24/7.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
